@@ -101,34 +101,46 @@ A: Free features include:
 ---
 
 ### Q: 広告を削除するには？
-A: 設定画面から「Pro」を購入することで、すべての広告を非表示にできます。月額プラン、年額プラン、または買い切りプランからお選びいただけます。
+A: アプリの「設定」からProにすると広告を非表示にできます。月額・年額・買い切りから選べます（[プラン一覧](index.md)）。
 
 ### Q: How do I remove ads?
-A: You can hide all ads by purchasing "Pro" from the Settings screen. You can choose from monthly, yearly, or lifetime plans.
+A: Get Pro in the app's Settings to hide ads. You can choose a monthly, yearly, or lifetime plan ([View plans](index.md)).
+
+---
+
+### Q: 年額Proの無料体験は誰が対象で、どう請求されますか？
+A: App Storeの購入確認画面に2週間無料と表示された年額プランを確定すると、無料体験が始まります。続けると、体験終了時にAppleから表示された年額が全額請求され、購読は毎年自動更新されます。日本では年額3,000円、ほかは購入確認画面の価格です。無料体験の表示がない場合は、確定時に通常の年額が請求されます。
+
+無料体験の対象は、国・地域と購入履歴で決まります。すでに月額や年額を契約中の方や、同じApple Accountで同じ購読グループのお試しオファーを利用済みの方は対象外です。
+
+### Q: Who can get the Yearly Pro free trial, and how is it billed?
+A: Your free trial starts when the App Store purchase confirmation screen shows 2 weeks free and you confirm the yearly plan. If you continue, Apple charges you the full yearly price when the trial ends, and your subscription renews automatically each year. The yearly price is ¥3,000 in Japan, or the price shown on the confirmation screen elsewhere. If no free trial appears, Apple charges you the regular yearly price when you confirm.
+
+Eligibility depends on your country or region and purchase history. You are not eligible if you already have a monthly or yearly plan, or if you used an introductory offer in the same Nokoribi Pro subscription group with the same Apple Account.
 
 ---
 
 ### Q: 購入を復元するには？
-A: Pro購入画面の「購入を復元」ボタンから、以前の購入を復元できます。
+A: 購入時と同じApple Accountでサインインし、Pro購入画面の「購入を復元」をタップすると、有効なサブスクリプションも買い切りも復元できます。復元しても無料体験は再度付与されません。
 
 ### Q: How do I restore my purchase?
-A: You can restore previous purchases using the "Restore Purchases" button on the Pro purchase screen.
+A: Sign in with the same Apple Account you used to buy Pro, then tap "Restore purchases" on the Pro purchase screen to restore an active subscription or a lifetime purchase. Restoring does not grant another free trial.
 
 ---
 
 ### Q: サブスクリプションを解約するには？
-A: App Storeの「サブスクリプションを管理」から解約できます。解約後も、現在の課金期間終了までPro機能をご利用いただけます。
+A: のこりびの「設定」＞「サブスクリプションの管理」、またはiPhoneの「設定」＞自分の名前＞「サブスクリプション」から解約できます。継続を希望しない場合は、無料期間・有料期間ともに終了の24時間以上前に解約してください。アプリやのこりびのアカウントを削除しても解約されないため、Appleでの解約が必要です。解約後にProを使える期限はAppleの表示で確認し、手順は[Appleの解約手順](https://support.apple.com/ja-jp/118428)をご覧ください。
 
 ### Q: How do I cancel my subscription?
-A: You can cancel from "Manage Subscriptions" in the App Store. After cancellation, you can continue to use Pro features until the end of the current billing period.
+A: You can cancel in Nokoribi under Settings > Manage subscription, or on your iPhone under Settings > your name > Subscriptions. If you do not want to continue, cancel at least 24 hours before your free or paid period ends. Deleting the app or your Nokoribi account does not cancel your plan, so you still need to cancel with Apple. Check the date shown by Apple for how long Pro stays available after canceling, and see [Apple's cancellation instructions](https://support.apple.com/en-us/118428).
 
 ---
 
 ### Q: 買い切りプランとサブスクリプションの違いは何ですか？
-A: サブスクリプション（月額・年額）は定期的な支払いで、解約するとPro機能が無効になります。買い切りプラン（ライフタイム）は一度のお支払いで永久にPro機能をご利用いただけます。
+A: 買い切りは一度の支払いで、月額・年額は契約を続けている間、定期的に請求されます。買い切りを購入しても、契約中のサブスクリプションの更新停止はAppleで行ってください。
 
 ### Q: What is the difference between the lifetime plan and subscriptions?
-A: Subscriptions (monthly/yearly) require recurring payments, and Pro features are disabled upon cancellation. The lifetime plan is a one-time payment that grants permanent access to Pro features.
+A: The lifetime plan is a one-time payment, while monthly and yearly plans are billed regularly while your subscription stays active. Even if you buy the lifetime plan, you still need to stop renewal of any existing subscription with Apple.
 
 ---
 

@@ -1,6 +1,6 @@
 # 利用規約
 
-最終更新日: 2026年3月15日
+最終更新日: 2026年11月25日
 
 ## 1. はじめに
 
@@ -25,20 +25,23 @@
 ## 5. サブスクリプションおよびアプリ内課金
 
 ### 5.1 Proプラン
-本アプリでは、追加機能をご利用いただくための以下のプランを提供しています。
 
-- **月額プラン**: ¥300/月（自動更新サブスクリプション）
-- **年額プラン**: ¥3,000/年（自動更新サブスクリプション、約2ヶ月分お得）
-- **買い切りプラン**: ¥9,800（一度のお支払いで永久にご利用可能）
+のこりびProでは次の3つのプランを提供しています。以下は日本のApp Storeの価格例で、正確な料金は購入時にご利用地域のApp Storeに表示される金額です。
+
+- **月額プラン** 300円/月（月単位のサブスクリプション）
+- **年額プラン** 3,000円/年（年単位のサブスクリプション）
+- **買い切りプラン** 5,980円（1回払い）
 
 ### 5.2 自動更新（月額・年額プランのみ）
-サブスクリプションは、現在の期間終了の24時間前までにキャンセルしない限り、自動的に更新されます。
+
+Appleの購入確認画面で2週間無料と表示された年額プランの購入を確定すると、無料体験が始まります。そのまま続けると、無料体験の終了時にAppleから年額が一括で請求され、購読は毎年自動更新されます。同じApple Accountで「のこりびPro」の同じ購読グループのお試しオファーを利用できるのは1回までです。通常料金の月額プランまたは年額プランに加入した場合は、購入時にAppleから請求され、購読は月額プランなら毎月、年額プランなら毎年自動更新されます。
 
 ### 5.3 買い切りプラン
 買い切りプランを購入すると、永久にPro機能をご利用いただけます。購入は同じApple IDでサインインしているすべてのデバイスで復元できます。
 
 ### 5.4 キャンセル
-サブスクリプションはいつでもApp Storeの設定からキャンセルできます。キャンセル後も、現在の課金期間終了までサービスをご利用いただけます。
+
+サブスクリプションの確認や解約は、のこりびの設定、または[Appleのサブスクリプションの解約手順](https://support.apple.com/ja-jp/118428)から行えます。更新を希望しない場合は、無料期間または有料の利用期間が終わる24時間以上前に解約してください。解約後にProを使える期限は、Appleが表示する期限に従います。のこりびのアプリやアカウントを削除しても、購読は自動では止まりません。
 
 ### 5.5 返金
 返金については、Appleの返金ポリシーに従います。
@@ -73,7 +76,7 @@
 
 # Terms of Service
 
-Last updated: March 15, 2026
+Last updated: November 25, 2026
 
 ## 1. Introduction
 
@@ -98,20 +101,23 @@ The remaining days displayed in the App are statistical estimates based on the M
 ## 5. Subscriptions and In-App Purchases
 
 ### 5.1 Pro Plan
-The App offers the following plans for access to additional features:
 
-- **Monthly Plan**: ¥300/month (auto-renewing subscription)
-- **Yearly Plan**: ¥3,000/year (auto-renewing subscription, save approximately 2 months)
-- **Lifetime Plan**: ¥9,800 (one-time payment for permanent access)
+Nokoribi Pro offers three plans. The prices below are examples for the App Store in Japan, and the exact price is what your regional App Store shows at purchase.
+
+- **Monthly Plan** ¥300/month (monthly subscription)
+- **Yearly Plan** ¥3,000/year (yearly subscription)
+- **Lifetime Plan** ¥5,980 (one-time payment)
 
 ### 5.2 Auto-Renewal (Monthly and Yearly Plans Only)
-Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period.
+
+When Apple's purchase confirmation screen shows 2 weeks free and you confirm the Yearly Plan, your free trial starts. If you continue, Apple charges you the full yearly price when the trial ends, and your subscription renews automatically each year. You can use an introductory offer in the same Nokoribi Pro subscription group only once with the same Apple Account. If you subscribe to the Monthly or Yearly Plan at the regular price, Apple charges you at purchase, and your subscription renews automatically each month for the Monthly Plan or each year for the Yearly Plan.
 
 ### 5.3 Lifetime Plan
 Once the Lifetime Plan is purchased, you have permanent access to Pro features. Purchases can be restored on all devices signed in with the same Apple ID.
 
 ### 5.4 Cancellation
-You can cancel your subscription at any time through your App Store settings. After cancellation, you can continue to use the service until the end of the current billing period.
+
+You can check or cancel your subscription in Nokoribi's settings or by following [Apple's subscription cancellation steps](https://support.apple.com/en-us/118428). If you do not want your subscription to renew, cancel at least 24 hours before your free trial or paid period ends. After you cancel, check the end date in Apple's subscription settings to see how long you can keep using Nokoribi Pro. Deleting the Nokoribi app or your Nokoribi account does not cancel your subscription.
 
 ### 5.5 Refunds
 Refunds are subject to Apple's refund policy.

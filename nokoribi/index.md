@@ -41,17 +41,21 @@ Pro is required to set or change your own photo. An already applied photo contin
 
 ## プラン / Plans
 
-| プラン / Plan | 料金 / Price |
+| プラン / Plan | 料金（日本のApp Storeの価格例） / Price (examples for the App Store in Japan) |
 |--------------|-------------|
-| 月額プラン / Monthly | ¥300/月 / ¥300/month |
-| 年額プラン / Yearly | ¥3,000/年 / ¥3,000/year（約2ヶ月分お得 / Save ~2 months） |
-| 買い切り / Lifetime | ¥9,800（永久利用 / Permanent access） |
+| 月額プラン / Monthly | 300円/月 / ¥300/month |
+| 年額プラン / Yearly | 3,000円/年（対象の方は2週間無料） / ¥3,000/year (2-week free trial for eligible users) |
+| 買い切り / Lifetime | 5,980円（1回払い） / ¥5,980 (one-time payment) |
+
+実際の年額料金は、App Storeの購入確認画面でご確認ください。続けない場合は、無料期間が終わる24時間以上前に解約してください。続ける場合は、無料期間の終了時にAppleから年額が一括で請求され、購読は毎年自動更新されます。
+
+Check the App Store purchase confirmation screen for your actual yearly price. If you do not want to continue, cancel at least 24 hours before your free trial ends. If you continue, Apple charges you the full yearly price when the trial ends, and your subscription renews automatically each year.
 
 ---
 
 ## ダウンロード / Download
 
-[![Download on the App Store](https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83)](https://apps.apple.com/app/idXXXXXXXXXX)
+[![Download on the App Store](https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83)](https://apps.apple.com/app/id6777329500)
 
 ---
 
