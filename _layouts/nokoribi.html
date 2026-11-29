@@ -6,7 +6,7 @@
 {%- if page.section == 'home' -%}{%- assign heading = page.title -%}{%- endif -%}
 {%- assign canon = home | append: suffix | absolute_url -%}
 <!doctype html>
-<html lang="{{ page.lang }}">
+<html lang="{{ page.lang }}" data-section="{{ page.section }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,6 +16,7 @@
   {% for locale in site.data.nokoribi.navigation %}
   <link rel="alternate" hreflang="{{ locale[0] }}" href="{{ locale[1].path | append: suffix | absolute_url }}">
   {% endfor %}
+  <script>{% include nokoribi-language.js %}</script>
   <link rel="icon" type="image/webp" href="{{ '/nokoribi/assets/app-icon.webp' | relative_url }}">
   <link rel="stylesheet" href="{{ '/nokoribi/site.css' | relative_url }}">
   {% if page.section == 'terms' or page.section == 'privacy' %}<link rel="stylesheet" href="{{ '/nokoribi/legal.css' | relative_url }}">{% endif %}
@@ -43,7 +44,7 @@
           <summary aria-label="{{ labels.choose }} ({{ labels.native }})">{{ labels.short }}</summary>
           <ul aria-label="{{ labels.choose }}">
             {% for locale in site.data.nokoribi.navigation %}
-            <li><a lang="{{ locale[0] }}" hreflang="{{ locale[0] }}" href="{{ locale[1].path | append: suffix | relative_url }}"{% if locale[0] == page.lang %} aria-current="true"{% endif %}>{{ locale[1].native }}</a></li>
+            <li><a lang="{{ locale[0] }}" hreflang="{{ locale[0] }}" href="{{ locale[1].path | append: suffix | relative_url }}?lang={{ locale[0] }}"{% if locale[0] == page.lang %} aria-current="true"{% endif %}>{{ locale[1].native }}</a></li>
             {% endfor %}
           </ul>
         </details>
