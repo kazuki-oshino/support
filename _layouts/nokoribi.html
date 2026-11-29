@@ -1,0 +1,69 @@
+{%- assign labels = site.data.nokoribi.navigation[page.lang] -%}
+{%- assign ja_home = '/nokoribi/' -%}
+{%- assign en_home = '/nokoribi/en/' -%}
+{%- assign suffix = page.section -%}
+{%- if page.section == 'home' -%}{%- assign suffix = '' -%}{%- endif -%}
+{%- if page.lang == 'en' -%}
+  {%- assign home = en_home -%}
+  {%- assign other_home = ja_home -%}
+  {%- assign other_lang = 'ja' -%}
+{%- else -%}
+  {%- assign home = ja_home -%}
+  {%- assign other_home = en_home -%}
+  {%- assign other_lang = 'en' -%}
+{%- endif -%}
+{%- assign heading = page.title | append: ' | ' | append: labels.name -%}
+{%- if page.section == 'home' -%}{%- assign heading = page.title -%}{%- endif -%}
+{%- assign canon = home | append: suffix | absolute_url -%}
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ heading | escape }}</title>
+  {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
+  <link rel="canonical" href="{{ canon }}">
+  <link rel="alternate" hreflang="ja" href="{{ ja_home | append: suffix | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ en_home | append: suffix | absolute_url }}">
+  <link rel="icon" type="image/webp" href="{{ '/nokoribi/assets/app-icon.webp' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/nokoribi/site.css' | relative_url }}">
+  {% if page.section == 'terms' or page.section == 'privacy' %}<link rel="stylesheet" href="{{ '/nokoribi/legal.css' | relative_url }}">{% endif %}
+  {% if page.section == 'support' %}<link rel="stylesheet" href="{{ '/nokoribi/faq.css' | relative_url }}">{% endif %}
+  {% if page.section == 'home' %}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ heading | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ canon }}">
+  <meta property="og:image" content="{{ '/nokoribi/assets/train-window.webp' | absolute_url }}">
+  {% endif %}
+</head>
+<body>
+  <a class="skip" href="#main">{{ labels.skip }}</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="{{ home | relative_url }}" aria-label="{{ labels.home }}">
+        <img src="{{ '/nokoribi/assets/app-icon.webp' | relative_url }}" alt="" width="144" height="144">
+        <b>{{ labels.name }}</b>
+      </a>
+      <nav class="nav" aria-label="{{ labels.nav }}">
+        <a class="about" href="{{ home | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>{{ labels.about }}</a>
+        <a href="{{ home | append: 'support' | relative_url }}"{% if page.section == 'support' %} aria-current="page"{% endif %}>{{ labels.support }}</a>
+        <a class="language" lang="{{ other_lang }}" hreflang="{{ other_lang }}" href="{{ other_home | append: suffix | relative_url }}">{{ labels.alternate }}</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    {{ content }}
+  </main>
+  <footer class="footer"{% if page.section == 'support' %} id="アプリ情報--app-information"{% elsif page.section == 'home' %} id="リンク--links"{% endif %}>
+    <div class="wrap footer-inner">
+      <small>© techgamelife</small>
+      <nav class="footlinks" aria-label="{{ labels.related }}">
+        <a{% if page.section == 'home' %} id="お問い合わせ--contact"{% endif %} href="{{ home | append: 'support' | relative_url }}#contact">{{ labels.contact }}</a>
+        <a href="{{ home | append: 'privacy' | relative_url }}"{% if page.section == 'privacy' %} aria-current="page"{% endif %}>{{ labels.privacy }}</a>
+        <a href="{{ home | append: 'terms' | relative_url }}"{% if page.section == 'terms' %} aria-current="page"{% endif %}>{{ labels.terms }}</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

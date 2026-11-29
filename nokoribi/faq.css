@@ -1,0 +1,10 @@
+.faq-body, .faq-translation {
+  scroll-margin-block-start: 5.5rem;
+}
+.faq-body ul {
+  padding: 0 1.5rem 1rem 1.7rem;
+  color: var(--quiet);
+  line-height: 1.85;
+}
+.faq-translation { display: none; }
+.faq-translation:target { display: inline-block; margin-bottom: .8rem; }

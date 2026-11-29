@@ -1,0 +1,67 @@
+---
+layout: nokoribi
+---
+{% assign copy = page %}
+{% assign images = '/nokoribi/assets/' | relative_url %}
+<section class="wrap cover" id="のこりび--nokoribi" aria-labelledby="cover-title">
+  <div>
+    <p class="kicker">{{ copy.kicker }}</p>
+    <h1 id="cover-title"><span>{{ copy.headline[0] }}</span><span>{{ copy.headline[1] }}</span></h1>
+    <p class="lead">{{ copy.description }}</p>
+    <div class="actions" id="ダウンロード--download">
+      <a class="button" href="https://apps.apple.com/app/id6777329500">{{ copy.store_label }}</a>
+      <a class="text-link" href="support">{{ copy.help_label }}</a>
+    </div>
+  </div>
+  <div class="still">
+    <figure class="print">
+      <img src="{{ images }}train-window.webp" alt="{{ copy.train_alt }}" width="1400" height="933" class="landscape" fetchpriority="high">
+      <figcaption>{{ copy.caption }}</figcaption>
+    </figure>
+    <img src="{{ images }}{{ copy.screen }}" alt="{{ copy.screen_alt }}" width="600" height="1304" class="phone">
+  </div>
+</section>
+<section class="features" id="主な機能--features">
+  <div class="wrap">
+    <div class="section-heading"><h2>{{ copy.features_title }}</h2></div>
+    <div class="stories">
+      {% for story in copy.stories %}
+      <article class="story">
+        <img src="{{ images }}{{ story.image }}.webp" alt="" width="{{ story.width }}" height="{{ story.height }}" class="{{ story.image }}" loading="lazy">
+        <h3>{{ story.title }}</h3>
+        <p>{{ story.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="plans" id="plans" aria-labelledby="プラン--plans">
+  <div class="wrap plan-layout">
+    <div>
+      <h2 id="プラン--plans">{{ copy.plans_title }}</h2>
+      <nav class="plan-links" aria-label="{{ copy.compare }}">
+        {% for link in copy.feature_links %}
+        <a id="{{ link.old_id }}" href="support#{{ link.question }}">{{ link.text }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+    <div>
+      <table>
+        <caption>{{ copy.prices }}</caption>
+        <thead><tr><th scope="col">{{ copy.plan }}</th><th scope="col">{{ copy.price }}</th></tr></thead>
+        <tbody>
+          {% for item in copy.plans %}
+          <tr><th scope="row">{{ item.name }}</th><td>{{ item.price }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      <p>{{ copy.billing }}</p>
+    </div>
+  </div>
+</section>
+<section class="support-strip">
+  <div class="wrap">
+    <div><h2>{{ copy.support_title }}</h2><p>{{ copy.support_intro }}</p></div>
+    <a class="button" href="support">{{ copy.faq_label }}</a>
+  </div>
+</section>
