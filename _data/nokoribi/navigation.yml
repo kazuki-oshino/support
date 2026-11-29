@@ -1,4 +1,8 @@
 ja:
+  path: /nokoribi/
+  native: 日本語
+  short: 日本語
+  choose: 表示言語
   name: のこりび
   home: のこりび トップ
   about: アプリ紹介
@@ -9,8 +13,11 @@ ja:
   nav: サイト内
   related: 関連リンク
   skip: 本文へ移動
-  alternate: English
 en:
+  path: /nokoribi/en/
+  native: English
+  short: English
+  choose: Site language
   name: Nokoribi
   home: Nokoribi home
   about: The app
@@ -21,4 +28,78 @@ en:
   nav: Main navigation
   related: Related links
   skip: Skip to content
-  alternate: 日本語
+zh-Hant:
+  path: /nokoribi/zh-Hant/
+  native: 繁體中文
+  short: 繁體中文
+  choose: 顯示語言
+  name: Nokoribi
+  home: Nokoribi 首頁
+  about: App 介紹
+  support: 支援
+  contact: 聯絡我們
+  privacy: 隱私權政策
+  terms: 使用條款
+  nav: 主選單
+  related: 相關連結
+  skip: 跳至主要內容
+ko:
+  path: /nokoribi/ko/
+  native: 한국어
+  short: 한국어
+  choose: 표시 언어
+  name: Nokoribi
+  home: Nokoribi 홈
+  about: 앱 소개
+  support: 고객지원
+  contact: 문의하기
+  privacy: 개인정보 처리방침
+  terms: 이용약관
+  nav: 주요 메뉴
+  related: 관련 링크
+  skip: 본문 바로가기
+de:
+  path: /nokoribi/de/
+  native: Deutsch
+  short: Deutsch
+  choose: Sprache der Website
+  name: Nokoribi
+  home: Nokoribi-Startseite
+  about: Die App
+  support: Hilfe
+  contact: Kontakt
+  privacy: Datenschutzerklärung
+  terms: Nutzungsbedingungen
+  nav: Hauptnavigation
+  related: Weitere Links
+  skip: Zum Inhalt springen
+pt-BR:
+  path: /nokoribi/pt-BR/
+  native: Português (Brasil)
+  short: Português
+  choose: Idioma do site
+  name: Nokoribi
+  home: Página inicial do Nokoribi
+  about: O app
+  support: Suporte
+  contact: Contato
+  privacy: Política de privacidade
+  terms: Termos de uso
+  nav: Menu principal
+  related: Links relacionados
+  skip: Ir para o conteúdo
+es-419:
+  path: /nokoribi/es-419/
+  native: Español (Latinoamérica)
+  short: Español
+  choose: Idioma del sitio
+  name: Nokoribi
+  home: Inicio de Nokoribi
+  about: La app
+  support: Ayuda
+  contact: Contacto
+  privacy: Política de privacidad
+  terms: Términos de uso
+  nav: Menú principal
+  related: Enlaces relacionados
+  skip: Ir al contenido

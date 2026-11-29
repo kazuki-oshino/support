@@ -1,0 +1,102 @@
+groups:
+  using: Nokoribi nutzen
+  partner: Mit der Partnerin oder dem Partner teilen
+  data: Daten und Fotos
+  pro: Pro und Käufe
+questions:
+  start-solo:
+    title: Kann ich auch allein starten?
+    answer: |-
+      Ja. Starte einfach mit deiner eigenen Wunschliste und lade deine Partnerin oder deinen Partner per Code ein, sobald du bereit bist.
+    keywords: allein starten, Solo-Modus, Wunschliste, Einladungscode
+  q-what-features-are-available-for-free:
+    title: Welche Funktionen sind kostenlos verfügbar?
+    answer: |-
+      Zu den kostenlosen Funktionen gehören:
+
+      - Countdown-Anzeige der verbleibenden Tage
+      - Verwaltung der Wunschliste
+      - Paar-Modus (Partner:in verknüpfen)
+      - Gemeinsame To-do-Listen
+      - Erinnerungszeitleiste für die Wünsche, die ihr euch erfüllt habt
+      - Bis zu 3 persönliche und 3 gemeinsame Jahrestage
+      - Ein Foto pro erreichtem Ziel
+      - Basis-Widgets
+      - Anzeige des Lebenszeit-Fortschrittsbalkens
+      - Designfarben Forest und Ocean
+    keywords: kostenlose Funktionen, gratis, Funktionsumfang, Paar-Modus
+  q-how-do-anniversaries-work:
+    title: Wie funktionieren Jahrestage?
+    answer: |-
+      Füge Geburtstage, Hochzeitstage, den Tag eures Kennenlernens und andere wichtige Daten hinzu, um die Tage bis zum nächsten Termin sowie die seitdem vergangene Zeit zu sehen. Du kannst persönliche und gemeinsame Jahrestage getrennt verwalten und optional Titelbilder hinzufügen. Kostenlos kannst du in beiden Bereichen jeweils bis zu 3 Jahrestage anlegen, mit Pro jeweils bis zu 10.
+    keywords: Jahrestage, Countdown, Geburtstag, Hochzeitstag
+  q-how-will-the-home-styles-and-photos-planned-for-v118-work:
+    title: Wie funktionieren Stile und Fotos auf dem Startbildschirm?
+    answer: |-
+      In den Einstellungen kannst du kostenlos zwischen „Moderner Stil“ mit Foto und „Klassisch“ wechseln. „Moderner Stil“ bietet außerdem 4 kostenlose voreingestellte Fotos. Um ein eigenes Foto festzulegen oder zu ändern, ist Pro erforderlich. Vor dem Speichern kannst du Position und Zoom anpassen. Ein bereits eingestelltes Foto wird auch nach Ablauf von Pro weiterhin angezeigt. Wenn du ein voreingestelltes Foto auswählst und speicherst, wird dein vorheriges Foto allein durch eine Verlängerung von Pro nicht wiederhergestellt. Wähle das Foto stattdessen erneut aus und speichere es.
+    keywords: Startbildschirm, Moderner Stil, Klassisch, eigenes Foto
+  partner-link:
+    title: Wie verknüpfe ich mich mit meiner Partnerin oder meinem Partner?
+    answer: |-
+      Öffne das Menü oben links auf dem Startbildschirm und wähle „Partner:in verknüpfen“. Eine Person sendet ihren Einladungscode, die andere gibt ihn ein und bestätigt die Verknüpfung.
+    keywords: Partner:in verknüpfen, Einladungscode, Paar-Modus, koppeln
+  q-how-do-i-report-a-shared-photo:
+    title: Wie melde ich ein geteiltes Foto?
+    answer: |-
+      Öffne das Menü bei einem von deiner Partnerin oder deinem Partner geteilten Foto und wähle „Foto melden“. Das gemeldete Foto wird auf deinem Bildschirm ausgeblendet und vom Betreiber geprüft. Wenn du mit dieser Person keine Fotos mehr teilen möchtest, öffne oben links in der App „Partner:in verknüpfen“ und hebe die Verknüpfung auf.
+    keywords: Foto melden, geteiltes Foto, Verknüpfung aufheben, Missbrauch
+  q-where-is-my-data-stored:
+    title: Wo werden meine Daten gespeichert?
+    answer: |-
+      Dein Profil wird auf deinem Gerät und online gespeichert – auch im Solo-Modus. Ab v1.12 werden Texte aus der Wunschliste und zu erreichten Zielen ebenfalls auf deinem Gerät und online gespeichert. Die Online-Kopie befindet sich im Solo-Modus in deinem persönlichen Bereich oder bei einer Verknüpfung mit deiner Partnerin oder deinem Partner im gemeinsamen Bereich. Im Solo-Modus unter v1.11 und älter bleiben diese Texte auf deinem Gerät. Jahrestage werden sowohl für die persönliche als auch für die gemeinsame Nutzung online gespeichert. Persönliche Jahrestage sind nur für dich zugänglich, während gemeinsame Jahrestage mit deiner aktuellen Partnerin oder deinem aktuellen Partner geteilt werden. Fotos zu erreichten Zielen werden in der Regel auf deinem Gerät gespeichert, aber Fotos zu erreichten Zielen, die du zum Teilen auswählst, sowie Titelbilder von Jahrestagen werden online gespeichert.
+    keywords: Datenspeicherung, Datenschutz, Cloud, Fotos speichern
+  new-device:
+    title: Kann ich meine Daten auf einem neuen iPhone wiederherstellen?
+    answer: |-
+      Nokoribi bietet keinen Wiederherstellungs-Login für ein neues Gerät. Texte lassen sich nur abrufen, wenn die App dich mit derselben anonymen Benutzer-ID authentifiziert hat und die Texte bereits auf dem Server gespeichert sind. Fotos, die nur auf dem alten Gerät gespeichert waren, können online nicht wiederhergestellt werden.
+    keywords: neues iPhone, Gerätewechsel, Daten wiederherstellen, Backup
+  q-can-i-share-or-recover-home-settings-and-photos-planned-for-v118:
+    title: Kann ich Startbildschirm-Einstellungen und Fotos teilen oder wiederherstellen?
+    answer: |-
+      Die Einstellungen für den Startbildschirm-Stil, das Foto und die Anzeigeposition werden unabhängig von deiner Designfarbe nur auf deinem Gerät gespeichert. Sie werden nicht mit deiner Partnerin oder deinem Partner geteilt, nicht online synchronisiert und lassen sich nicht online wiederherstellen. Eine rein lokale Speicherung auf dem Gerät garantiert keinen Ausschluss aus System-Backups oder Geräteübertragungen, und eine Wiederherstellung darüber ist nicht garantiert. Wenn du die Verknüpfung aufhebst, bleiben diese Einstellungen erhalten. Wenn du dein Konto löschst, werden sie von deinem Gerät entfernt.
+    keywords: Startbildschirm-Foto, Designfarbe, Backup, Konto löschen
+  q-what-are-the-pro-features:
+    title: Welche Funktionen bietet Pro?
+    answer: |-
+      Zu den Pro-Funktionen gehören:
+
+      - Werbefreie Nutzung
+      - Erweiterte Foto-Erinnerungen (bis zu 3 Fotos pro erreichtem Ziel anhängen)
+      - Alle 8 Designfarben
+      - Detaillierte Tempo-Analyse
+      - Individuelle Widget-Anpassung
+      - Individuelles Zieldatum festlegen
+      - Bis zu 10 persönliche und 10 gemeinsame Jahrestage
+    keywords: Pro-Funktionen, Vorteile, Designfarben, werbefrei
+  q-how-do-i-remove-ads:
+    title: Wie entferne ich Werbung?
+    answer: |-
+      Hol dir Pro in den Einstellungen der App, um Werbung auszublenden. Du kannst zwischen einem Monats-, Jahres- oder Lifetime-Tarif wählen ([Tarife ansehen](./#plans)).
+    keywords: Werbung entfernen, werbefrei, Pro, Tarife
+  q-who-can-get-the-yearly-pro-free-trial-and-how-is-it-billed:
+    title: Wer erhält den kostenlosen Testzeitraum für den Pro-Jahrestarif und wie wird abgerechnet?
+    answer: |-
+      Dein kostenloser Testzeitraum beginnt, wenn auf dem Kaufbestätigungsbildschirm im App Store „2 Wochen kostenlos“ angezeigt wird und du den Jahrestarif bestätigst. Wenn du das Abo weiterführst, berechnet dir Apple nach Ablauf des Testzeitraums den vollen Jahrespreis, und dein Abo verlängert sich jedes Jahr automatisch. In den [Tarifen](./#plans) findest du ein Preisbeispiel für den Jahrespreis im deutschen App Store. Deinen tatsächlichen Preis siehst du auf dem Kaufbestätigungsbildschirm. Wird kein kostenloser Testzeitraum angezeigt, berechnet dir Apple bei der Bestätigung den regulären Jahrespreis.
+
+      Die Berechtigung hängt von deinem Land bzw. deiner Region sowie deiner Kaufhistorie ab. Du bist nicht berechtigt, wenn du bereits einen Monats- oder Jahrestarif hast oder mit demselben Apple Account schon ein Einführungsangebot in derselben Nokoribi-Pro-Abogruppe genutzt hast.
+    keywords: kostenloser Testzeitraum, 2 Wochen, Jahresabo, Abrechnung
+  q-how-do-i-restore-my-purchase:
+    title: Wie stelle ich meinen Kauf wieder her?
+    answer: |-
+      Melde dich mit demselben Apple Account an, mit dem du Pro gekauft hast, und tippe auf dem Pro-Kaufbildschirm auf „Käufe wiederherstellen“, um ein aktives Abo oder einen Lifetime-Kauf wiederherzustellen. Durch das Wiederherstellen erhältst du keinen erneuten kostenlosen Testzeitraum.
+    keywords: Käufe wiederherstellen, Apple Account, Abo, Lifetime-Kauf
+  q-how-do-i-cancel-my-subscription:
+    title: Wie kündige ich mein Abo?
+    answer: |-
+      Du kannst in Nokoribi unter Einstellungen > Abonnement verwalten oder auf deinem iPhone unter Einstellungen > dein Name > Abonnements kündigen. Wenn du das Abo nicht fortführen möchtest, kündige mindestens 24 Stunden vor Ablauf des kostenlosen oder kostenpflichtigen Zeitraums. Das Löschen der App oder deines Nokoribi-Kontos kündigt deinen Tarif nicht – du musst trotzdem über Apple kündigen. Wie lange Pro nach der Kündigung noch verfügbar bleibt, siehst du anhand des von Apple angezeigten Datums. Weitere Infos findest du in der [Kündigungsanleitung von Apple](https://support.apple.com/de-de/118428).
+    keywords: Abo kündigen, Abonnement verwalten, 24 Stunden, Kündigung
+  q-what-is-the-difference-between-the-lifetime-plan-and-subscriptions:
+    title: Was ist der Unterschied zwischen dem Lifetime-Tarif und den Abos?
+    answer: |-
+      Der Lifetime-Tarif ist eine Einmalzahlung, während Monats- und Jahrestarife regelmäßig abgerechnet werden, solange dein Abo aktiv bleibt. Auch wenn du den Lifetime-Tarif kaufst, musst du die Verlängerung eines bestehenden Abos weiterhin bei Apple beenden.
+    keywords: Lifetime-Tarif, Einmalzahlung, Abo, Unterschied

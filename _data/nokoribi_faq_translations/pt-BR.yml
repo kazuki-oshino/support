@@ -1,0 +1,102 @@
+groups:
+  using: Usando o Nokoribi
+  partner: Compartilhamento com pessoa parceira
+  data: Dados e fotos
+  pro: Pro e compras
+questions:
+  start-solo:
+    title: Posso começar por conta própria?
+    answer: |-
+      Sim. Comece a sua própria Lista de desejos e convide sua pessoa parceira com um código quando quiser.
+    keywords: modo solo, começar sozinho, código de convite, lista de desejos
+  q-what-features-are-available-for-free:
+    title: Quais recursos estão disponíveis gratuitamente?
+    answer: |-
+      Os recursos gratuitos incluem:
+
+      - Exibição do Contador de dias restantes
+      - Gerenciamento da Lista de desejos
+      - Modo Casal (vincular pessoa parceira)
+      - Listas de tarefas compartilhadas
+      - Linha de memórias para rever os desejos realizados
+      - Até 3 datas comemorativas pessoais e 3 compartilhadas
+      - Uma foto por registro de conquista
+      - Widgets básicos
+      - Exibição da barra de progresso do tempo de vida
+      - Cores de tema Forest e Ocean
+    keywords: plano gratuito, recursos grátis, versão gratuita, funções
+  q-how-do-anniversaries-work:
+    title: Como funcionam as datas comemorativas?
+    answer: |-
+      Adicione aniversários, aniversários de casamento, o dia em que vocês se conheceram e outras datas importantes para acompanhar quantos dias faltam até a próxima ocorrência e o tempo decorrido desde a data. Você pode manter as datas comemorativas pessoais e compartilhadas separadas e adicionar fotos de capa opcionais. É possível criar até 3 datas comemorativas em cada categoria gratuitamente, ou até 10 com o Pro.
+    keywords: datas comemorativas, aniversários, contagem regressiva, foto de capa
+  q-how-will-the-home-styles-and-photos-planned-for-v118-work:
+    title: Como funcionam os estilos e as fotos da tela inicial?
+    answer: |-
+      Em Configurações, você pode alternar gratuitamente entre o estilo Moderno, baseado em fotos, e o estilo Clássico existente. O estilo Moderno também oferece 4 fotos predefinidas gratuitas. É necessário ter o Pro para definir ou alterar sua própria foto, e você pode ajustar a posição e o zoom antes de salvar. Uma foto já aplicada continua sendo exibida mesmo após o término do Pro. Se você selecionar e salvar uma foto predefinida, apenas renovar o Pro não restaurará sua foto anterior. Selecione e salve a foto novamente.
+    keywords: estilo da tela inicial, Moderno, Clássico, foto de fundo
+  partner-link:
+    title: Como faço para vincular minha pessoa parceira?
+    answer: |-
+      Abra o menu no canto superior esquerdo da tela inicial e selecione Vincular pessoa parceira. Uma pessoa envia o código de convite. A outra insere o código e confirma a vinculação.
+    keywords: vincular pessoa parceira, código de convite, casal, conectar
+  q-how-do-i-report-a-shared-photo:
+    title: Como faço para denunciar uma foto compartilhada?
+    answer: |-
+      Abra o menu em uma foto compartilhada pela sua pessoa parceira e escolha "Denunciar foto". A foto denunciada será ocultada da sua tela e analisada pela equipe responsável. Se você não quiser mais continuar compartilhando fotos com essa pessoa parceira, abra Vincular pessoa parceira no menu superior esquerdo do app e desfaça a vinculação.
+    keywords: denunciar foto, foto compartilhada, desvincular, moderação
+  q-where-is-my-data-stored:
+    title: Onde meus dados ficam armazenados?
+    answer: |-
+      Seu perfil é salvo no seu dispositivo e online, inclusive no Modo Solo. A partir da v1.12, os textos da Lista de desejos e das conquistas também são salvos no seu dispositivo e online. A cópia online fica na sua área pessoal no Modo Solo ou na sua área compartilhada quando você se vincula a uma pessoa parceira. No Modo Solo na v1.11 e versões anteriores, os textos permanecem no seu dispositivo. As datas comemorativas são armazenadas online, tanto para uso pessoal quanto compartilhado. As datas comemorativas pessoais ficam disponíveis apenas para você, enquanto as compartilhadas ficam disponíveis para sua pessoa parceira atual. As fotos de conquistas normalmente ficam armazenadas no seu dispositivo, mas as fotos de conquistas que você escolher compartilhar e as imagens de capa das datas comemorativas são armazenadas online.
+    keywords: armazenamento, nuvem, privacidade, dados online
+  new-device:
+    title: Posso recuperar meus dados em um novo iPhone?
+    answer: |-
+      O Nokoribi não possui login de recuperação para um novo dispositivo. Só é possível recuperar os textos se o app já tiver autenticado você com o mesmo identificador de usuário anônimo e os textos já estiverem salvos no servidor. Fotos mantidas apenas no dispositivo antigo não podem ser recuperadas online.
+    keywords: novo iPhone, trocar de celular, recuperar dados, backup
+  q-can-i-share-or-recover-home-settings-and-photos-planned-for-v118:
+    title: Posso compartilhar ou recuperar as configurações e fotos da tela inicial?
+    answer: |-
+      As configurações de estilo, foto e posição de exibição da tela inicial são salvas apenas no seu dispositivo, separadamente da Cor do tema. Elas não são compartilhadas com sua pessoa parceira, nem sincronizadas ou recuperáveis online. O armazenamento exclusivo no dispositivo não garante a exclusão de backups ou transferências do sistema operacional, e a recuperação por meio deles não é garantida. Elas são mantidas quando você desfaz a vinculação e são removidas do seu dispositivo quando você exclui sua conta.
+    keywords: tela inicial, backup, excluir conta, sincronização
+  q-what-are-the-pro-features:
+    title: Quais são os recursos do Pro?
+    answer: |-
+      Os recursos do Pro incluem:
+
+      - Experiência sem anúncios
+      - Memórias com mais fotos (anexe até 3 fotos por conquista)
+      - Todas as 8 opções de Cor do tema
+      - Análise detalhada de ritmo
+      - Personalização de widgets
+      - Definição de data-alvo personalizada
+      - Até 10 datas comemorativas pessoais e 10 compartilhadas
+    keywords: Nokoribi Pro, recursos pagos, benefícios, assinatura
+  q-how-do-i-remove-ads:
+    title: Como removo os anúncios?
+    answer: |-
+      Adquira o Pro em Configurações no app para ocultar os anúncios. Você pode escolher entre o plano mensal, anual ou vitalício ([Ver planos](./#plans)).
+    keywords: remover anúncios, sem anúncios, propaganda, plano Pro
+  q-who-can-get-the-yearly-pro-free-trial-and-how-is-it-billed:
+    title: Quem pode obter o teste grátis do Pro anual e como funciona a cobrança?
+    answer: |-
+      Seu teste grátis começa quando a tela de confirmação de compra da App Store exibir 2 semanas grátis e você confirmar o plano anual. Se você continuar, a Apple cobrará o valor anual integral ao término do período de teste, e sua assinatura será renovada automaticamente a cada ano. Consulte os [planos](./#plans) para ver um exemplo do preço anual na App Store do Brasil. Verifique a tela de confirmação de compra para conferir o preço real. Se nenhum teste grátis aparecer, a Apple cobrará o preço anual regular no momento da confirmação.
+
+      A elegibilidade depende do seu país ou região e do seu histórico de compras. Você não será elegível se já tiver um plano mensal ou anual, ou se já tiver usado uma oferta introdutória no mesmo grupo de assinaturas do Nokoribi Pro com a mesma Conta Apple.
+    keywords: teste grátis, 2 semanas grátis, plano anual, cobrança
+  q-how-do-i-restore-my-purchase:
+    title: Como faço para restaurar minha compra?
+    answer: |-
+      Inicie sessão com a mesma Conta Apple usada para comprar o Pro e toque em "Restaurar compras" na tela de compra do Pro para restaurar uma assinatura ativa ou uma compra vitalícia. A restauração não concede um novo teste grátis.
+    keywords: restaurar compras, compra vitalícia, Conta Apple, assinatura
+  q-how-do-i-cancel-my-subscription:
+    title: Como faço para cancelar minha assinatura?
+    answer: |-
+      Você pode cancelar no Nokoribi em Configurações > Gerenciar assinatura, ou no seu iPhone em Ajustes > seu nome > Assinaturas. Se não quiser continuar, cancele pelo menos 24 horas antes do fim do período grátis ou pago. Excluir o app ou a sua conta do Nokoribi não cancela o plano, portanto você ainda precisa fazer o cancelamento pela Apple. Verifique a data exibida pela Apple para saber até quando o Pro continuará disponível após o cancelamento e consulte as [instruções de cancelamento da Apple](https://support.apple.com/pt-br/118428).
+    keywords: cancelar assinatura, gerenciar assinatura, renovação, cancelamento
+  q-what-is-the-difference-between-the-lifetime-plan-and-subscriptions:
+    title: Qual é a diferença entre o plano vitalício e as assinaturas?
+    answer: |-
+      O plano vitalício é um pagamento único, enquanto os planos mensal e anual são cobrados periodicamente enquanto a sua assinatura permanecer ativa. Mesmo que você compre o plano vitalício, ainda precisará interromper a renovação de qualquer assinatura existente pela Apple.
+    keywords: plano vitalício, pagamento único, assinatura mensal, assinatura anual

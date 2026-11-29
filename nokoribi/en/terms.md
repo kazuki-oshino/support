@@ -39,11 +39,11 @@ The remaining days displayed in the App are statistical estimates based on the M
 
 ### 5.1 Pro Plan
 
-Nokoribi Pro offers three plans. The prices below are examples for the App Store in Japan, and the exact price is what your regional App Store shows at purchase.
+Nokoribi Pro offers three plans. The prices below are examples for the U.S. App Store, and the exact price is what your regional App Store shows at purchase.
 
-- **Monthly Plan** ¥300/month (monthly subscription)
-- **Yearly Plan** ¥3,000/year (yearly subscription)
-- **Lifetime Plan** ¥5,980 (one-time payment)
+- **Monthly Plan** {{ site.data.nokoribi.pricing[page.lang].monthly }}/month (monthly subscription)
+- **Yearly Plan** {{ site.data.nokoribi.pricing[page.lang].yearly }}/year (yearly subscription)
+- **Lifetime Plan** {{ site.data.nokoribi.pricing[page.lang].lifetime }} (one-time payment)
 
 ### 5.2 Auto-Renewal (Monthly and Yearly Plans Only)
 

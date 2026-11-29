@@ -41,13 +41,15 @@ feature_links:
   - text: Home styles and photos
     old_id: v118で追加予定--planned-for-v118
     question: q-how-will-the-home-styles-and-photos-planned-for-v118-work
-prices: Pro pricing on the App Store in Japan
+prices: Pro pricing on the U.S. App Store
 plan: Plan
 price: Price
 plans:
-  - { name: Monthly, price: '¥300/month' }
-  - { name: Yearly, price: '¥3,000/year (2 weeks free for eligible users)' }
-  - { name: Lifetime, price: '¥5,980 (one-time payment)' }
+  - { key: monthly, name: Monthly }
+  - { key: yearly, name: Yearly, note: 2 weeks free for eligible users }
+  - { key: lifetime, name: Lifetime (one-time payment) }
+checked: Prices checked
+date_format: "%B %-d, %Y"
 billing: Check the App Store purchase confirmation screen for your actual yearly price. If you do not want to continue, cancel at least 24 hours before your free trial ends. If you continue, Apple charges you the full yearly price when the trial ends, and your subscription renews automatically each year.
 support_title: Support
 support_intro: Help with partner linking, changing phones, and purchases.

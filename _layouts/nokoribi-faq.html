@@ -2,10 +2,11 @@
 layout: nokoribi
 ---
 {% assign lang = page.lang %}
+{% assign localized = site.data.nokoribi_faq_translations[lang] %}
 {% if lang == 'ja' %}
   {% assign alternate = 'en' %}
   {% assign alternate_path = 'en/support.html' %}
-{% else %}
+{% elsif lang == 'en' %}
   {% assign alternate = 'ja' %}
   {% assign alternate_path = '../support.html' %}
 {% endif %}
@@ -20,7 +21,7 @@ layout: nokoribi
   <nav class="topic-nav" aria-labelledby="topics">
     <h2 id="topics">{{ page.topics }}</h2>
     {% for group in site.data.nokoribi_faq %}
-      <a href="#{{ group.id }}">{{ group[lang] }}</a>
+      <a href="#{{ group.id }}">{{ localized.groups[group.id] | default: group[lang] }}</a>
     {% endfor %}
   </nav>
   <div class="answers" id="よくある質問--faq">
@@ -31,14 +32,20 @@ layout: nokoribi
     <p class="result" role="status" data-results data-empty="{{ page.no_matches | escape }}" data-count="{{ page.match_count | escape }}"></p>
     {% for group in site.data.nokoribi_faq %}
       <section class="group" id="{{ group.id }}">
-        <h2>{{ group[lang] }}</h2>
+        <h2>{{ localized.groups[group.id] | default: group[lang] }}</h2>
         {% for question in group.questions %}
-          {% assign local = question[lang] %}
-          {% assign translation = question[alternate] %}
-          <details data-keywords="{{ question.keywords | escape }}">
+          {% if localized %}
+            {% assign anchor = question.en.id %}
+            {% assign local = localized.questions[anchor] %}
+          {% else %}
+            {% assign local = question[lang] %}
+            {% assign anchor = local.id %}
+          {% endif %}
+          <details data-keywords="{{ local.keywords | default: question.keywords | escape }}">
             <summary>{{ local.title | escape }}</summary>
-            <div class="faq-body" id="{{ local.id }}">
-              {% if translation.id != local.id %}
+            <div class="faq-body" id="{{ anchor }}">
+              {% assign translation = question[alternate] %}
+              {% if alternate and translation.id != anchor %}
                 <a class="faq-translation" id="{{ translation.id }}" href="{{ alternate_path }}#{{ translation.id }}" lang="{{ alternate }}" hreflang="{{ alternate }}">{% if alternate == 'en' %}Read this answer in English{% else %}この回答を日本語で読む{% endif %}</a>
               {% endif %}
               {{ local.answer | markdownify }}

@@ -178,14 +178,14 @@
       id: q-年額proの無料体験は誰が対象でどう請求されますか
       title: 年額Proの無料体験は誰が対象で、どう請求されますか？
       answer: |-
-        App Storeの購入確認画面に2週間無料と表示された年額プランを確定すると、無料体験が始まります。続けると、体験終了時にAppleから表示された年額が全額請求され、購読は毎年自動更新されます。日本では年額3,000円、ほかは購入確認画面の価格です。無料体験の表示がない場合は、確定時に通常の年額が請求されます。
+        App Storeの購入確認画面に2週間無料と表示された年額プランを確定すると、無料体験が始まります。続けると、体験終了時にAppleから表示された年額が全額請求され、購読は毎年自動更新されます。日本のApp Storeの年額例は[プラン一覧](./#plans)に掲載しています。実際の料金は購入確認画面でご確認ください。無料体験の表示がない場合は、確定時に通常の年額が請求されます。
 
         無料体験の対象は、国・地域と購入履歴で決まります。すでに月額や年額を契約中の方や、同じApple Accountで同じ購読グループのお試しオファーを利用済みの方は対象外です。
     en:
       id: q-who-can-get-the-yearly-pro-free-trial-and-how-is-it-billed
       title: Who can get the Yearly Pro free trial, and how is it billed?
       answer: |-
-        Your free trial starts when the App Store purchase confirmation screen shows 2 weeks free and you confirm the yearly plan. If you continue, Apple charges you the full yearly price when the trial ends, and your subscription renews automatically each year. The yearly price is ¥3,000 in Japan, or the price shown on the confirmation screen elsewhere. If no free trial appears, Apple charges you the regular yearly price when you confirm.
+        Your free trial starts when the App Store purchase confirmation screen shows 2 weeks free and you confirm the yearly plan. If you continue, Apple charges you the full yearly price when the trial ends, and your subscription renews automatically each year. See the [plans](./#plans) for an example of the yearly price in the U.S. App Store. Check the purchase confirmation screen for your actual price. If no free trial appears, Apple charges you the regular yearly price when you confirm.
 
         Eligibility depends on your country or region and purchase history. You are not eligible if you already have a monthly or yearly plan, or if you used an introductory offer in the same Nokoribi Pro subscription group with the same Apple Account.
   - keywords: 課金 反映 purchases restore

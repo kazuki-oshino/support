@@ -2,6 +2,7 @@
 layout: nokoribi
 ---
 {% assign copy = page %}
+{% assign pricing = site.data.nokoribi.pricing[page.lang] %}
 {% assign images = '/nokoribi/assets/' | relative_url %}
 <section class="wrap cover" id="のこりび--nokoribi" aria-labelledby="cover-title">
   <div>
@@ -47,14 +48,15 @@ layout: nokoribi
     </div>
     <div>
       <table>
-        <caption>{{ copy.prices }}</caption>
+        <caption><a href="https://apps.apple.com/{{ pricing.storefront }}/app/id6777329500">{{ copy.prices }}</a></caption>
         <thead><tr><th scope="col">{{ copy.plan }}</th><th scope="col">{{ copy.price }}</th></tr></thead>
         <tbody>
           {% for item in copy.plans %}
-          <tr><th scope="row">{{ item.name }}</th><td>{{ item.price }}</td></tr>
+          <tr><th scope="row">{{ item.name }}</th><td>{{ pricing[item.key] }}{% if item.note %} <small>{{ item.note }}</small>{% endif %}</td></tr>
           {% endfor %}
         </tbody>
       </table>
+      <p class="price-date">{{ copy.checked }} <time datetime="{{ site.data.nokoribi.pricing.verified_on }}">{{ site.data.nokoribi.pricing.verified_on | date: copy.date_format }}</time></p>
       <p>{{ copy.billing }}</p>
     </div>
   </div>

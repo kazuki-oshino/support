@@ -45,9 +45,11 @@ prices: Proの料金（日本のApp Storeの価格例）
 plan: プラン
 price: 料金
 plans:
-  - { name: 月額, price: 300円／月 }
-  - { name: 年額, price: '3,000円／年（対象の方は2週間無料）' }
-  - { name: 買い切り, price: '5,980円（1回払い）' }
+  - { key: monthly, name: 月額 }
+  - { key: yearly, name: 年額, note: 対象の方は2週間無料 }
+  - { key: lifetime, name: 買い切り（1回払い） }
+checked: 価格確認日
+date_format: "%Y年%m月%d日"
 billing: 実際の年額料金は、App Storeの購入確認画面でご確認ください。続けない場合は、無料期間が終わる24時間以上前に解約してください。続ける場合は、無料期間の終了時にAppleから年額が一括で請求され、購読は毎年自動更新されます。
 support_title: サポート
 support_intro: パートナーとの連携、機種変更、購入について。

@@ -59,9 +59,9 @@ legacy_english_fragments:
 
 のこりびProでは次の3つのプランを提供しています。以下は日本のApp Storeの価格例で、正確な料金は購入時にご利用地域のApp Storeに表示される金額です。
 
-- **月額プラン** 300円/月（月単位のサブスクリプション）
-- **年額プラン** 3,000円/年（年単位のサブスクリプション）
-- **買い切りプラン** 5,980円（1回払い）
+- **月額プラン** {{ site.data.nokoribi.pricing[page.lang].monthly }}/月（月単位のサブスクリプション）
+- **年額プラン** {{ site.data.nokoribi.pricing[page.lang].yearly }}/年（年単位のサブスクリプション）
+- **買い切りプラン** {{ site.data.nokoribi.pricing[page.lang].lifetime }}（1回払い）
 
 ### 5.2 自動更新（月額・年額プランのみ）
 

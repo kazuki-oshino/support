@@ -1,0 +1,10 @@
+# Current standard customer prices, verified against App Store Connect and the
+# public product page for each storefront. Each locale presents a named example.
+verified_on: "2026-11-29"
+ja: { storefront: jp, monthly: "300円", yearly: "3,000円", lifetime: "5,980円" }
+en: { storefront: us, monthly: "US$1.99", yearly: "US$19.99", lifetime: "US$39.99" }
+zh-Hant: { storefront: tw, monthly: "NT$60", yearly: "NT$690", lifetime: "NT$1,290" }
+ko: { storefront: kr, monthly: "₩3,300", yearly: "₩33,000", lifetime: "₩66,000" }
+de: { storefront: de, monthly: "1,99 €", yearly: "22,99 €", lifetime: "44,99 €" }
+pt-BR: { storefront: br, monthly: "R$ 12,90", yearly: "R$ 129,90", lifetime: "R$ 249,90" }
+es-419: { storefront: mx, monthly: "MX$39", yearly: "MX$399", lifetime: "MX$899" }
